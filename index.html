@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Receba o seu acesso</title>
+<meta name="claude:search" content="Página de apoio pós-pagamento para quem ainda não recebeu o acesso a um produto digital. Explica como enviar o comprovativo e tem um botão que abre o WhatsApp com a mensagem já escrita.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c1c19;--paper:#142824;--ink:#ecf6f2;--muted:#a5beb7;--line:#2c4a43;--wait:#3a2f10;--waitink:#ffd97a;--go:#35d07f;--goink:#06240f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.55 Figtree,system-ui,sans-serif;padding:20px 16px 32px}
+main{max-width:27rem;margin:0 auto;background:var(--paper);border-radius:18px 18px 4px 4px;padding:24px 22px}
+.status{background:var(--wait);color:var(--waitink);border-radius:10px;padding:10px 14px;font-weight:600;margin:0 0 20px}
+h1{font-size:1.75rem;line-height:1.15;font-weight:800;margin:0 0 12px}
+p{margin:0 0 12px;color:var(--muted)}
+ol{margin:20px 0;padding:18px 0 4px 1.3em;border-top:2px dashed var(--line)}
+li{margin-bottom:10px;padding-left:4px}
+li::marker{font-weight:800}
+a.btn{display:block;text-align:center;background:var(--go);color:var(--goink);font-weight:800;font-size:1.1rem;text-decoration:none;padding:17px;border-radius:14px}
+a.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+small{display:block;text-align:center;color:var(--muted);margin-top:14px}
+</style>
+</head>
+<body>
+<main>
+  <p class="status">⏳ O seu pagamento pode ainda estar em verificação.</p>
+  <h1>Ainda não recebeu o acesso no WhatsApp?</h1>
+  <p>Fique tranquilo. A confirmação de pagamentos por referência pode demorar um pouco.</p>
+  <p>Envie-nos o comprovativo e a nossa equipa irá verificar o pagamento e reenviar o seu acesso.</p>
+  <ol>
+    <li>Toque no botão verde abaixo.</li>
+    <li>No WhatsApp, envie a mensagem que já está escrita.</li>
+    <li>Anexe a foto ou o PDF do comprovativo e envie.</li>
+  </ol>
+  <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Enviar comprovativo no WhatsApp</a>
+  <small>Não precisa de pagar novamente. Guarde o seu comprovativo.</small>
+</main>
+<script>
+// ALTERE AQUI: número do suporte com o código do país, só dígitos
+const NUMERO = "244959117093";
+const MENSAGEM = "Olá! Fiz o pagamento por referência e ainda não recebi o acesso. Vou enviar o meu comprovativo a seguir.";
+document.getElementById("wa").href = "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(MENSAGEM);
+</script>
+</body>
+</html>
